@@ -1,6 +1,8 @@
 import type { MetadataRoute } from "next";
 import { PROFILE } from "@/lib/profile";
 
+export const dynamic = "force-static";
+
 export default function manifest(): MetadataRoute.Manifest {
   return {
     name: PROFILE.name,
