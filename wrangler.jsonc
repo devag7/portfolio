@@ -11,8 +11,6 @@
   },
   "observability": { "enabled": true },
   "workers_dev": true,
-  "preview_urls": false
-  // The me.devshipit.com custom domain is added at cutover, after the
-  // existing CNAME to Vercel is removed:
-  // "routes": [{ "pattern": "me.devshipit.com", "custom_domain": true }]
+  "preview_urls": false,
+  "routes": [{ "pattern": "me.devshipit.com", "custom_domain": true }]
 }
