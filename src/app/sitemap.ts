@@ -1,6 +1,8 @@
 import type { MetadataRoute } from "next";
 import { PROJECTS, SITE } from "@/lib/profile";
 
+export const dynamic = "force-static";
+
 /** One page, plus its real screenshots and code images as an image sitemap. */
 export default function sitemap(): MetadataRoute.Sitemap {
   const images = [`${SITE}/og.png`, ...PROJECTS.flatMap((p) => (p.image ? [`${SITE}${p.image.src}`] : []))];

@@ -1,6 +1,12 @@
 import type { NextConfig } from "next";
 
-const nextConfig: NextConfig = {
+// DEPLOY_TARGET=cloudflare builds a static export into out/, served by the
+// Cloudflare Worker in cloudflare/worker.js (see wrangler.jsonc). That Worker
+// applies the redirects, the Markdown rewrite and the headers below, which a
+// static export can't carry. Any other build keeps the Node server output.
+const cloudflare = process.env.DEPLOY_TARGET === "cloudflare";
+
+const serverConfig: NextConfig = {
   output: "standalone",
   poweredByHeader: false,
   async redirects() {
@@ -50,4 +56,10 @@ const nextConfig: NextConfig = {
   },
 };
 
-export default nextConfig;
+const cloudflareConfig: NextConfig = {
+  output: "export",
+  poweredByHeader: false,
+  images: { unoptimized: true },
+};
+
+export default cloudflare ? cloudflareConfig : serverConfig;
