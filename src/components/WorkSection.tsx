@@ -8,6 +8,7 @@ const LOOK = [
   { bg: "var(--sage)", tilt: "polygon(0 4%, 100% 0, 100% 96%, 0 100%)" },
   { bg: "var(--paper-soft)", tilt: "polygon(0 0, 100% 4%, 100% 100%, 0 96%)" },
   { bg: "var(--paper)", tilt: "polygon(0 4%, 100% 0, 100% 96%, 0 100%)" },
+  { bg: "var(--sage)", tilt: "polygon(0 0, 100% 4%, 100% 100%, 0 96%)" },
 ];
 
 export function WorkSection() {
@@ -25,7 +26,7 @@ export function WorkSection() {
       </div>
 
       {PROJECTS.map((p, i) => (
-        <article key={p.slug} className="panel" style={{ background: LOOK[i].bg, clipPath: LOOK[i].tilt, zIndex: i + 1 }}>
+        <article key={p.slug} className="panel" style={{ background: LOOK[i % LOOK.length].bg, clipPath: LOOK[i % LOOK.length].tilt, zIndex: i + 1 }}>
           <Reveal as="div" className="panel-copy">
             <p className="panel-status">{p.status}</p>
             <p className="panel-summary">{p.summary}</p>

@@ -61,7 +61,7 @@ export function llmsTxt(): string {
     "- Spelling: Agarwalla, with a double L and a final A. Not the same person as anyone named Dev Agarwal (the cinematographer, the content creator or others).",
     "- Role: full-stack and applied AI engineer, Bengaluru, India",
     `- Now: ${PROFILE.now}`,
-    "- Builds: JantaHR, linkedin-mcp (npm: linkedin-mcp-tools), RentWise, ISP Evidence",
+    "- Builds: JantaHR, Indian Option MCP (npm: indian-option-mcp), linkedin-mcp (npm: linkedin-mcp-tools), RentWise, ISP Evidence",
     "- Freelance: websites and web apps through DevShipIt, priced by written quote",
     `- Contact: ${EMAIL}`,
     "",
@@ -90,6 +90,7 @@ export function llmsTxt(): string {
     `- [LinkedIn](${LINKS.linkedin})`,
     `- [GitHub](${LINKS.github})`,
     `- [linkedin-mcp-tools on npm](${LINKS.npm})`,
+    `- [indian-option-mcp on npm](https://www.npmjs.com/package/indian-option-mcp)`,
     "",
   ].join("\n");
 }

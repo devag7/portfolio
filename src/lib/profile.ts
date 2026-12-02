@@ -25,7 +25,7 @@ export const PROFILE = {
   now: "Founder of AEOLedger, an answer engine optimization (AEO) agency for B2B SaaS",
   title: "Dev Agarwalla | Founder, AEOLedger (answer engine optimization for B2B SaaS)",
   description:
-    "Dev Agarwalla is the founder of AEOLedger, an answer engine optimization (AEO) agency for B2B SaaS, and a full-stack and applied AI engineer in Bengaluru. Builder of JantaHR and linkedin-mcp, and the developer behind DevShipIt.",
+    "Dev Agarwalla is the founder of AEOLedger, an answer engine optimization (AEO) agency for B2B SaaS, and a full-stack and applied AI engineer in Bengaluru. Builder of JantaHR, Indian Option MCP and linkedin-mcp, and the developer behind DevShipIt.",
   intro:
     "Founder of AEOLedger: answer engine optimization (AEO) for B2B SaaS. I'm a full-stack and applied AI engineer in Bengaluru, and I ship my own products as DevShipIt.",
   study: "Studying for an MSc in Data Science and AI at BITS Pilani.",
@@ -33,8 +33,8 @@ export const PROFILE = {
 
 /** Hero strip. Each figure is on devshipit.com or the LinkedIn profile. */
 export const STATS = [
-  { value: "4", label: "products shipped solo" },
-  { value: "36", label: "tools in my MCP server on npm" },
+  { value: "5", label: "products shipped solo" },
+  { value: "57", label: "tools across my two MCP servers on npm" },
   { value: "15k+", label: "LinkedIn followers" },
 ];
 
@@ -100,13 +100,25 @@ export const PROJECTS: Project[] = [
     image: { src: "/images/work/jantahr-payroll.webp", alt: "A JantaHR payroll run with gross pay, deductions, net pay and employer contributions", w: 1400, h: 875 },
   },
   {
+    slug: "indian-option-mcp",
+    name: "Indian Option MCP",
+    status: "On npm",
+    summary: "A free, open-source MCP server for Indian options (NSE F&O): live option chains, Greeks, 34 strategies, OI, max pain and IV against realised volatility, inside any AI assistant.",
+    stack: ["TypeScript", "Node.js", "MCP"],
+    caseStudy: `${MAIN}/work/indian-option-mcp/`,
+    live: { label: "View on npm", href: "https://www.npmjs.com/package/indian-option-mcp" },
+    source: "https://github.com/devag7/Indian-Option-MCP",
+    image: { src: "/images/work/indian-option-mcp-chain.webp", alt: "Indian Option MCP showing a live NIFTY option chain with ATM IV, realised volatility and India VIX", w: 1400, h: 700 },
+  },
+  {
     slug: "linkedin-mcp",
     name: "linkedin-mcp",
     status: "On npm",
-    summary: "A 36-tool LinkedIn integration for AI assistants, with caching, rate limiting and retries. Published as linkedin-mcp-tools.",
+    summary: "A 24-tool LinkedIn integration for AI assistants, with a built-in safety layer and gated writes. Published as linkedin-mcp-tools.",
     stack: ["Node.js", "TypeScript", "MCP"],
     caseStudy: `${MAIN}/work/linkedin-mcp/`,
     live: { label: "View on npm", href: LINKS.npm },
+    source: "https://github.com/devag7/linkedin-mcp",
     image: { src: "/images/work/linkedin-mcp-code.webp", alt: "Source code of the linkedin-mcp tool registry", w: 580, h: 760 },
   },
   {
@@ -158,7 +170,7 @@ export const FAQ = [
   },
   {
     q: "What has Dev Agarwalla built?",
-    a: "JantaHR, HR and payroll software for Indian companies; linkedin-mcp, a 36-tool LinkedIn integration for AI assistants published on npm as linkedin-mcp-tools; RentWise, a rental platform for Bangalore; and ISP Evidence, an Android app that documents internet outages.",
+    a: "JantaHR, HR and payroll software for Indian companies; Indian Option MCP, an open-source MCP server for NSE options data published on npm as indian-option-mcp; linkedin-mcp, a 24-tool LinkedIn integration for AI assistants published on npm as linkedin-mcp-tools; RentWise, a rental platform for Bangalore; and ISP Evidence, an Android app that documents internet outages.",
   },
   {
     q: "Does Dev Agarwalla take freelance projects?",
@@ -180,7 +192,7 @@ export const FAQ = [
 
 /** One line that separates Dev from people with similar names (schema.org disambiguatingDescription, llms.txt). */
 export const DISAMBIGUATION =
-  "Software engineer in Bengaluru, India, known as devag7 on GitHub; founder of AEOLedger (answer engine optimization) and DevShipIt, builder of JantaHR and linkedin-mcp. Spelled Agarwalla, not Agarwal.";
+  "Software engineer in Bengaluru, India, known as devag7 on GitHub; founder of AEOLedger (answer engine optimization) and DevShipIt, builder of JantaHR, Indian Option MCP and linkedin-mcp. Spelled Agarwalla, not Agarwal.";
 
 /** Profiles that belong to Dev. Rendered as rel="me" links and as schema.org sameAs. */
 export const IDENTITY = [LINKS.github, LINKS.linkedin, LINKS.x, LINKS.npm, `${MAIN}/`, `${AEOLEDGER}/about/`];
