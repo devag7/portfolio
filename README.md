@@ -1,5 +1,7 @@
 # me.devshipit.com
 
+![me.devshipit.com home page](docs/screenshot.png)
+
 Dev Agarwalla's personal site: experience, work, skills and contact. Products, case studies, prices and freelance services live on [devshipit.com](https://devshipit.com); this site links there instead of repeating them.
 
 - Next.js 16 (App Router), deployed on Vercel from `main`.
