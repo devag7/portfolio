@@ -1,4 +1,4 @@
-import { EMAIL, EXPERIENCE, FAQ, IDENTITY, LINKS, MAIN, MORE_PROJECTS, PROFILE, PROJECTS, SITE, SKILLS, STATS } from "./profile";
+import { EMAIL, EXPERIENCE, FAQ, IDENTITY, LINKS, MAIN, MORE_PROJECTS, PROFILE, PROJECTS, SITE, SKILLS, STATS, WRITING } from "./profile";
 
 /** The homepage as Markdown, for agents (served at /index.md and for Accept: text/markdown). */
 export function pageMarkdown(): string {
@@ -26,6 +26,11 @@ export function pageMarkdown(): string {
     "## Skills",
     "",
     ...SKILLS.map((s) => `- **${s.title}**: ${s.items.join(", ")}`),
+    "",
+    "## Writing",
+    "",
+    ...WRITING.map((w) => `- [${w.title}](${w.url}) (${w.date}): ${w.blurb}`),
+    `- Newsletter: [MERN to AI](${LINKS.newsletter}) on LinkedIn`,
     "",
     "## Quick answers",
     "",
@@ -83,6 +88,10 @@ export function llmsTxt(): string {
     "## Work (case studies on devshipit.com)",
     "",
     ...projects.map((p) => `- [${p.name}](${p.caseStudy}): ${p.summary}`),
+    "",
+    "## Writing (LinkedIn, MERN to AI newsletter)",
+    "",
+    ...WRITING.map((w) => `- [${w.title}](${w.url}): ${w.blurb}`),
     "",
     "## Elsewhere",
     "",

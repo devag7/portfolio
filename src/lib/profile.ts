@@ -146,6 +146,30 @@ export const MORE_PROJECTS: Project[] = [
   },
 ];
 
+export type Article = { title: string; url: string; date: string; blurb: string };
+
+/** Long-form posts by Dev on LinkedIn (MERN to AI newsletter). Titles and dates as published; newest first. */
+export const WRITING: Article[] = [
+  {
+    title: "Your React app might be an empty page to AI crawlers. Here's a 2-minute check.",
+    url: "https://www.linkedin.com/pulse/your-react-app-might-empty-page-ai-crawlers-heres-check-dev-agarwalla-h65af/",
+    date: "2026-11-15",
+    blurb: "Why ChatGPT and other AI crawlers often see a blank page on client-rendered sites, and how to test yours.",
+  },
+  {
+    title: "How to check whether ChatGPT recommends your SaaS (and what to do when it doesn't)",
+    url: "https://www.linkedin.com/pulse/how-check-whether-chatgpt-recommends-your-saas-what-do-dev-agarwalla-ktqaf/",
+    date: "2026-11-12",
+    blurb: "A repeatable way to measure whether AI assistants name your product for real buyer questions.",
+  },
+  {
+    title: "Five full-stack habits that matter more, not less, when AI writes half your code",
+    url: "https://www.linkedin.com/pulse/5-mern-stack-mistakes-costing-you-job-offers-dev-agarwalla--xblmc",
+    date: "2026-05-24",
+    blurb: "The engineering habits that still separate good full-stack work when an assistant writes the first draft.",
+  },
+];
+
 export const SKILLS = [
   { title: "Frontend", items: ["React and Next.js", "TypeScript", "Tailwind CSS", "Accessibility and SEO"] },
   { title: "Backend", items: ["Node.js, NestJS and Express", "PostgreSQL, MongoDB and Redis", "REST APIs with JWT and roles", "Supabase and Prisma"] },

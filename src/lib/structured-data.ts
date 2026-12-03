@@ -1,4 +1,4 @@
-import { AEOLEDGER, DISAMBIGUATION, EXPERIENCE, FAQ, IDENTITY, MAIN, PERSON_ID, PROFILE, PROJECTS, MORE_PROJECTS, SITE, EMAIL } from "./profile";
+import { AEOLEDGER, DISAMBIGUATION, EXPERIENCE, FAQ, IDENTITY, MAIN, PERSON_ID, PROFILE, PROJECTS, MORE_PROJECTS, SITE, EMAIL, WRITING } from "./profile";
 
 /** schema.org graph for the homepage: ProfilePage about one Person, shared with devshipit.com by @id. */
 export function structuredData() {
@@ -51,6 +51,17 @@ export function structuredData() {
         nationality: { "@type": "Country", name: "India" },
         subjectOf: projects.filter((p) => p.caseStudy).map((p) => ({ "@type": "CreativeWork", name: `${p.name} case study`, url: p.caseStudy })),
       },
+      ...WRITING.map((w) => ({
+        "@type": "Article",
+        "@id": `${w.url}#article`,
+        headline: w.title,
+        url: w.url,
+        datePublished: w.date,
+        description: w.blurb,
+        inLanguage: "en",
+        author: { "@id": PERSON_ID },
+        publisher: { "@type": "Organization", name: "LinkedIn", url: "https://www.linkedin.com/" },
+      })),
       {
         "@type": "FAQPage",
         "@id": `${SITE}/#faq`,
