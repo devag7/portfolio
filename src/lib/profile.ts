@@ -14,6 +14,11 @@ export const LINKS = {
   linkedin: "https://www.linkedin.com/in/devagarwalla",
   x: "https://x.com/DevAgarwalla",
   npm: "https://www.npmjs.com/package/linkedin-mcp-tools",
+  npmUser: "https://www.npmjs.com/~devag7",
+  devto: "https://dev.to/devag7",
+  glama: "https://glama.ai/mcp/servers/@devag7",
+  cal: "https://cal.com/dev-ag",
+  newsletter: "https://www.linkedin.com/newsletters/mern-to-ai-7464255331230121984/",
   devshipit: MAIN,
   aeoledger: `${AEOLEDGER}/`,
 };
@@ -154,6 +159,30 @@ export const MORE_PROJECTS: Project[] = [
   },
 ];
 
+export type Article = { title: string; url: string; date: string; blurb: string };
+
+/** Long-form posts by Dev on LinkedIn (MERN to AI newsletter). Titles and dates as published; newest first. */
+export const WRITING: Article[] = [
+  {
+    title: "Your React app might be an empty page to AI crawlers. Here's a 2-minute check.",
+    url: "https://www.linkedin.com/pulse/your-react-app-might-empty-page-ai-crawlers-heres-check-dev-agarwalla-h65af/",
+    date: "2026-11-15",
+    blurb: "Why ChatGPT and other AI crawlers often see a blank page on client-rendered sites, and how to test yours.",
+  },
+  {
+    title: "How to check whether ChatGPT recommends your SaaS (and what to do when it doesn't)",
+    url: "https://www.linkedin.com/pulse/how-check-whether-chatgpt-recommends-your-saas-what-do-dev-agarwalla-ktqaf/",
+    date: "2026-11-12",
+    blurb: "A repeatable way to measure whether AI assistants name your product for real buyer questions.",
+  },
+  {
+    title: "Five full-stack habits that matter more, not less, when AI writes half your code",
+    url: "https://www.linkedin.com/pulse/5-mern-stack-mistakes-costing-you-job-offers-dev-agarwalla--xblmc",
+    date: "2026-05-24",
+    blurb: "The engineering habits that still separate good full-stack work when an assistant writes the first draft.",
+  },
+];
+
 export const SKILLS = [
   { title: "Frontend", items: ["React and Next.js", "TypeScript", "Tailwind CSS", "Accessibility and SEO"] },
   { title: "Backend", items: ["Node.js, NestJS and Express", "PostgreSQL, MongoDB and Redis", "REST APIs with JWT and roles", "Supabase and Prisma"] },
@@ -179,7 +208,7 @@ export const FAQ = [
   },
   {
     q: "Where can I find Dev Agarwalla online?",
-    a: "His personal site is me.devshipit.com, his agency is aeoledger.com and his products are at devshipit.com. He is devag7 on GitHub and devagarwalla on LinkedIn.",
+    a: "His personal site is me.devshipit.com, his agency is aeoledger.com and his products are at devshipit.com. He is devag7 on GitHub, npm and dev.to, DevAgarwalla on X and devagarwalla on LinkedIn, where he writes the MERN to AI newsletter.",
   },
   {
     q: "Is this the same person as Dev Agarwal?",
@@ -196,5 +225,5 @@ export const DISAMBIGUATION =
   "Software engineer in Bengaluru, India, known as devag7 on GitHub; founder of AEOLedger (answer engine optimization) and DevShipIt, builder of JantaHR, Indian Option MCP and linkedin-mcp. Spelled Agarwalla, not Agarwal.";
 
 /** Profiles that belong to Dev. Rendered as rel="me" links and as schema.org sameAs. */
-export const IDENTITY = [LINKS.github, LINKS.linkedin, LINKS.x, LINKS.npm, `${MAIN}/`, `${AEOLEDGER}/about/`];
+export const IDENTITY = [LINKS.github, LINKS.linkedin, LINKS.x, LINKS.npmUser, LINKS.npm, LINKS.devto, LINKS.glama, LINKS.cal, `${MAIN}/`, `${AEOLEDGER}/about/`];
 

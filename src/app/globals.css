@@ -426,6 +426,14 @@ header a:hover { opacity: 0.7; }
 .skills-copy p { margin: 0; }
 .skills-copy strong { color: var(--paper); font-weight: 600; }
 .skills-study { font-size: 14px; color: rgba(253,253,253,0.62); }
+.writing { border-top: 1px solid rgba(253,253,253,0.18); padding-top: 48px; margin-top: 88px; }
+.writing-list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 48px; font-family: var(--font-nohemi); }
+.writing-list a { color: var(--paper); font-size: 17px; font-weight: 600; line-height: 1.4; text-decoration: underline; text-underline-offset: 4px; text-decoration-color: rgba(253,253,253,0.3); }
+.writing-list a:hover { text-decoration-color: var(--paper); }
+.writing-list p { margin: 12px 0 0; font-size: 14px; line-height: 1.6; color: rgba(253,253,253,0.7); }
+.writing-list time { display: block; margin-top: 8px; font-size: 13px; color: rgba(253,253,253,0.55); }
+.writing-more { margin: 32px 0 0; font-family: var(--font-nohemi); font-size: 14px; color: rgba(253,253,253,0.7); }
+.writing-more a { color: var(--paper); text-decoration: underline; text-underline-offset: 3px; }
 .skills-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 48px; border-top: 1px solid rgba(253,253,253,0.18); padding-top: 48px; }
 .skills-title { margin: 0 0 22px; font-family: var(--font-nohemi); font-weight: 600; font-size: 15px; }
 .skills-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 12px; font-family: var(--font-nohemi); font-size: 15px; color: rgba(253,253,253,0.85); }
@@ -468,7 +476,7 @@ header a:hover { opacity: 0.7; }
   .panel { grid-template-columns: 1fr; min-height: auto; position: relative; }
   .panel-media, .panel-media--tall { justify-self: start; width: 100%; max-width: 520px; }
   .skills-head { grid-template-columns: 1fr; gap: 32px; }
-  .skills-grid, .faq-list { grid-template-columns: 1fr; gap: 32px; }
+  .skills-grid, .faq-list, .writing-list { grid-template-columns: 1fr; gap: 32px; }
   .more-row { grid-template-columns: 1fr auto; }
   .more-status { display: none; }
   .more-summary { grid-column: 1 / -1; grid-row: 2; }
