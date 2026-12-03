@@ -12,5 +12,6 @@
   "observability": { "enabled": true },
   "workers_dev": true,
   "preview_urls": false,
+  "previews": {},
   "routes": [{ "pattern": "me.devshipit.com", "custom_domain": true }]
 }
