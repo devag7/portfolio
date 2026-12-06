@@ -7,6 +7,7 @@ export function AboutSkills() {
       <div className="skills-head">
         <h2 className="display-2">
           <span>Built in code.</span>
+          {" "}
           <span>Designed for humans.</span>
         </h2>
         <div className="skills-copy">

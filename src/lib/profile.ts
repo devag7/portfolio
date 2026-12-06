@@ -28,9 +28,9 @@ export const PROFILE = {
   role: "Founder, AEOLedger",
   location: "Bengaluru, India",
   now: "Founder of AEOLedger, an answer engine optimization (AEO) agency for B2B SaaS",
-  title: "Dev Agarwalla | Founder, AEOLedger (answer engine optimization for B2B SaaS)",
+  title: "Dev Agarwalla | Founder of AEOLedger, full-stack AI engineer",
   description:
-    "Dev Agarwalla is the founder of AEOLedger, an answer engine optimization (AEO) agency for B2B SaaS, and a full-stack and applied AI engineer in Bengaluru. Builder of JantaHR, Indian Option MCP and linkedin-mcp, and the developer behind DevShipIt.",
+    "Dev Agarwalla founded AEOLedger, an answer engine optimization agency for B2B SaaS. Full-stack AI engineer in Bengaluru who built JantaHR and Indian Option MCP.",
   intro:
     "Founder of AEOLedger: answer engine optimization (AEO) for B2B SaaS. I'm a full-stack and applied AI engineer in Bengaluru, and I ship my own products as DevShipIt.",
   study: "Studying for an MSc in Data Science and AI at BITS Pilani.",
