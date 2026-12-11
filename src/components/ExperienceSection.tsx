@@ -25,6 +25,7 @@ export function ExperienceSection() {
       <div className="exp-head">
         <h2 className="display-2">
           <span>Where I&apos;ve</span>
+          {" "}
           <span className="exp-head-indent">been building</span>
         </h2>
         <p className="exp-lead">

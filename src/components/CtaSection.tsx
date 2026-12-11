@@ -7,6 +7,7 @@ export function CtaSection() {
     <section id="cta" data-bg="light" className="cta">
       <Reveal as="h2" className="display-2 cta-title">
         <span>Have a project</span>
+        {" "}
         <span>in mind?</span>
       </Reveal>
       <span aria-hidden="true" className="cta-underline" />

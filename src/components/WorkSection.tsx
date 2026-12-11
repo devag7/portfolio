@@ -17,6 +17,7 @@ export function WorkSection() {
       <div className="work-intro">
         <h2 className="display-2">
           <span>Things I&apos;ve</span>
+          {" "}
           <span>built and shipped.</span>
         </h2>
         <p className="work-intro-lead">
