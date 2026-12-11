@@ -18,6 +18,7 @@ export const LINKS = {
   devto: "https://dev.to/devag7",
   glama: "https://glama.ai/mcp/servers/@devag7",
   cal: "https://cal.com/dev-ag",
+  crunchbase: "https://www.crunchbase.com/person/dev-agarwalla",
   newsletter: "https://www.linkedin.com/newsletters/mern-to-ai-7464255331230121984/",
   devshipit: MAIN,
   aeoledger: `${AEOLEDGER}/`,
@@ -225,5 +226,5 @@ export const DISAMBIGUATION =
   "Software engineer in Bengaluru, India, known as devag7 on GitHub; founder of AEOLedger (answer engine optimization) and DevShipIt, builder of JantaHR, Indian Option MCP and linkedin-mcp. Spelled Agarwalla, not Agarwal.";
 
 /** Profiles that belong to Dev. Rendered as rel="me" links and as schema.org sameAs. */
-export const IDENTITY = [LINKS.github, LINKS.linkedin, LINKS.x, LINKS.npmUser, LINKS.npm, LINKS.devto, LINKS.glama, LINKS.cal, `${MAIN}/`, `${AEOLEDGER}/about/`];
+export const IDENTITY = [LINKS.github, LINKS.linkedin, LINKS.x, LINKS.npmUser, LINKS.npm, LINKS.devto, LINKS.glama, LINKS.cal, LINKS.crunchbase, `${MAIN}/`, `${AEOLEDGER}/about/`];
 
