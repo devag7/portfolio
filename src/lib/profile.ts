@@ -164,10 +164,9 @@ export const MORE_PROJECTS: Project[] = [
   {
     slug: "pastyy",
     name: "Pastyy",
-    status: "Live",
+    status: "Team project",
     summary: "Collaborative cloud storage and file sharing with team folders and Google sign-in, built with two other developers.",
     stack: ["Next.js", "MongoDB", "Google OAuth"],
-    live: { label: "Open Pastyy", href: "https://pastyy.run.place/" },
   },
 ];
 
