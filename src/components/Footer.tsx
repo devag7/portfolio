@@ -5,10 +5,10 @@ import { useLocalTimeIST } from "@/lib/clock";
 import { Reveal } from "./Reveal";
 import { EMAIL, LINKS, MAIN } from "@/lib/profile";
 
-/** Dev's own work only: JantaHR screens and real source code from his projects. */
+/** Dev's own work only: product screens and real source code from his projects. */
 const SHOTS = [
   { src: "/images/work/jantahr-payroll.webp", w: 230, top: "8%", left: "30%", rotate: -7, delay: 0, alt: "JantaHR payroll run" },
-  { src: "/images/work/rentwise-code.webp", w: 150, top: "30%", left: "14%", rotate: 6, delay: 80, alt: "RentWise source code" },
+  { src: "/images/work/rentwise-home.webp", w: 200, top: "32%", left: "10%", rotate: 6, delay: 80, alt: "RentWise home page" },
   { src: "/images/work/jantahr-compliance.webp", w: 210, top: "26%", left: "48%", rotate: -3, delay: 160, alt: "JantaHR compliance calendar" },
   { src: "/images/work/linkedin-mcp-code.webp", w: 150, top: "6%", left: "66%", rotate: 8, delay: 240, alt: "linkedin-mcp source code" },
   { src: "/images/work/jantahr-overview.webp", w: 200, top: "42%", left: "72%", rotate: -9, delay: 320, alt: "JantaHR dashboard" },

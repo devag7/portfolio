@@ -31,7 +31,7 @@ export const PROFILE = {
   now: "Founder of AEOLedger, an answer engine optimization (AEO) agency for B2B SaaS",
   title: "Dev Agarwalla | Founder of AEOLedger, full-stack AI engineer",
   description:
-    "Dev Agarwalla founded AEOLedger, an answer engine optimization agency for B2B SaaS. Full-stack AI engineer in Bengaluru who built JantaHR and Indian Option MCP.",
+    "Dev Agarwalla founded AEOLedger, an answer engine optimization agency for B2B SaaS. Full-stack AI engineer in Bengaluru who built JantaHR, RentWise and Stoop.",
   intro:
     "Founder of AEOLedger: answer engine optimization (AEO) for B2B SaaS. I'm a full-stack and applied AI engineer in Bengaluru, and I ship my own products as DevShipIt.",
   study: "Studying for an MSc in Data Science and AI at BITS Pilani.",
@@ -40,13 +40,13 @@ export const PROFILE = {
 /** Hero strip. Each figure is on devshipit.com or the LinkedIn profile. */
 export const STATS = [
   { value: "5", label: "products shipped solo" },
-  { value: "57", label: "tools across my two MCP servers on npm" },
+  { value: "60", label: "tools across my two MCP servers on npm" },
   { value: "15k+", label: "LinkedIn followers" },
 ];
 
 export type Role = { org: string; role: string; when: string; year: string; summary: string };
 
-/** Most recent first. October 2026. */
+/** Most recent first. December 2026. */
 export const EXPERIENCE: Role[] = [
   {
     org: "AEOLedger",
@@ -98,7 +98,7 @@ export const PROJECTS: Project[] = [
     slug: "jantahr",
     name: "JantaHR",
     status: "Live",
-    summary: "HR and payroll for Indian companies: PF, ESI, professional tax, LWF and TDS every month, filing-ready files and a compliance calendar.",
+    summary: "HR and payroll for Indian companies. PF, ESI, professional tax, LWF and TDS every month, files ready to upload, and every due date on a calendar. Free for small teams, open source.",
     stack: ["NestJS", "Next.js", "PostgreSQL", "Supabase", "Razorpay"],
     caseStudy: `${MAIN}/work/jantahr/`,
     live: { label: "Open JantaHR", href: "https://jantahr.devshipit.com" },
@@ -109,7 +109,7 @@ export const PROJECTS: Project[] = [
     slug: "indian-option-mcp",
     name: "Indian Option MCP",
     status: "On npm",
-    summary: "A free, open-source MCP server for Indian options (NSE F&O): live option chains, Greeks, 34 strategies, OI, max pain and IV against realised volatility, inside any AI assistant.",
+    summary: "NSE's own MCP has no option chain. This one does: live chains, Greeks, max pain, IV rank and 34 strategies in Claude, Cursor or any AI assistant. 36 tools, free and open source.",
     stack: ["TypeScript", "Node.js", "MCP"],
     caseStudy: `${MAIN}/work/indian-option-mcp/`,
     live: { label: "View on npm", href: "https://www.npmjs.com/package/indian-option-mcp" },
@@ -120,7 +120,7 @@ export const PROJECTS: Project[] = [
     slug: "linkedin-mcp",
     name: "linkedin-mcp",
     status: "On npm",
-    summary: "A 24-tool LinkedIn integration for AI assistants, with a built-in safety layer and gated writes. Published as linkedin-mcp-tools.",
+    summary: "A LinkedIn MCP server with 24 tools for profiles, jobs, companies, feed and inbox. It runs on your own computer, and writes stay off until you turn them on.",
     stack: ["Node.js", "TypeScript", "MCP"],
     caseStudy: `${MAIN}/work/linkedin-mcp/`,
     live: { label: "View on npm", href: LINKS.npm },
@@ -131,12 +131,23 @@ export const PROJECTS: Project[] = [
     slug: "rentwise",
     name: "RentWise",
     status: "Live",
-    summary: "Is your Bangalore rent fair? RentWise prices every listing against the median of real comparable listings, with a rent index, area pages and alerts.",
-    stack: ["Next.js", "TypeScript", "PostgreSQL", "Redis", "Socket.io"],
+    summary: "Flats for rent in Bangalore, with the usual rent for similar flats beside each one. Check a rent, see rent by area, or list a flat free.",
+    stack: ["Next.js", "TypeScript", "Cloudflare Workers", "PostgreSQL", "Supabase"],
     live: { label: "Open RentWise", href: "https://rentwise.devshipit.com" },
     caseStudy: `${MAIN}/work/rentwise/`,
     source: "https://github.com/devag7/rentwise",
-    image: { src: "/images/work/rentwise-code.webp", alt: "RentWise map clustering code with Bangalore area coordinates", w: 580, h: 760 },
+    image: { src: "/images/work/rentwise-areas.webp", alt: "RentWise rent by area page with the median rent for each flat size and the cheapest and most expensive areas for a 2BHK", w: 1374, h: 810 },
+  },
+  {
+    slug: "stoop",
+    name: "Stoop",
+    status: "Live, in beta",
+    summary: "An open-source Slack alternative: channels, threads, huddles, shared docs and an assistant that asks before it changes anything. Free to host yourself.",
+    stack: ["Next.js", "tRPC", "PostgreSQL", "Yjs", "MCP"],
+    live: { label: "Open Stoop", href: "https://stoop.devshipit.com" },
+    caseStudy: `${MAIN}/work/stoop/`,
+    source: "https://github.com/devag7/Stoop",
+    image: { src: "/images/work/stoop-channel.webp", alt: "A Stoop channel with messages, reactions and an open thread", w: 1400, h: 875 },
   },
 ];
 
@@ -145,7 +156,7 @@ export const MORE_PROJECTS: Project[] = [
   {
     slug: "isp-evidence",
     name: "ISP Evidence",
-    status: "In testing",
+    status: "Not released",
     summary: "Android app that logs connection drops, latency and jitter, then exports a PDF report for an ISP complaint.",
     stack: ["Android"],
     caseStudy: `${MAIN}/work/isp-evidence/`,
@@ -153,10 +164,9 @@ export const MORE_PROJECTS: Project[] = [
   {
     slug: "pastyy",
     name: "Pastyy",
-    status: "Live",
+    status: "Team project",
     summary: "Collaborative cloud storage and file sharing with team folders and Google sign-in, built with two other developers.",
     stack: ["Next.js", "MongoDB", "Google OAuth"],
-    live: { label: "Open Pastyy", href: "https://pastyy.run.place/" },
   },
 ];
 
@@ -193,7 +203,7 @@ export const SKILLS = [
 export const FAQ = [
   {
     q: "Who is Dev Agarwalla?",
-    a: "Dev Agarwalla is the founder of AEOLedger, an answer engine optimization (AEO) agency for B2B SaaS, and a full-stack and applied AI engineer based in Bengaluru, India. He builds his own products such as JantaHR and linkedin-mcp, and takes freelance web development work through DevShipIt.",
+    a: "Dev Agarwalla is the founder of AEOLedger, an answer engine optimization (AEO) agency for B2B SaaS, and a full-stack and applied AI engineer based in Bengaluru, India. He builds his own products, such as JantaHR, RentWise and Stoop, and takes freelance web development work through DevShipIt.",
   },
   {
     q: "What is AEOLedger?",
@@ -201,7 +211,7 @@ export const FAQ = [
   },
   {
     q: "What has Dev Agarwalla built?",
-    a: "JantaHR, HR and payroll software for Indian companies; Indian Option MCP, an open-source MCP server for NSE options data published on npm as indian-option-mcp; linkedin-mcp, a 24-tool LinkedIn integration for AI assistants published on npm as linkedin-mcp-tools; RentWise, a rental platform for Bangalore; and ISP Evidence, an Android app that documents internet outages.",
+    a: "JantaHR, HR and payroll software for Indian companies; RentWise, a site for renting flats in Bangalore that shows the usual rent beside each one; Stoop, an open-source Slack alternative; Indian Option MCP, an MCP server that gives AI assistants the NSE option chain, on npm as indian-option-mcp; and linkedin-mcp, a LinkedIn MCP server on npm as linkedin-mcp-tools.",
   },
   {
     q: "Does Dev Agarwalla take freelance projects?",
@@ -223,7 +233,7 @@ export const FAQ = [
 
 /** One line that separates Dev from people with similar names (schema.org disambiguatingDescription, llms.txt). */
 export const DISAMBIGUATION =
-  "Software engineer in Bengaluru, India, known as devag7 on GitHub; founder of AEOLedger (answer engine optimization) and DevShipIt, builder of JantaHR, Indian Option MCP and linkedin-mcp. Spelled Agarwalla, not Agarwal.";
+  "Software engineer in Bengaluru, India, known as devag7 on GitHub; founder of AEOLedger (answer engine optimization) and DevShipIt, builder of JantaHR, RentWise, Stoop, Indian Option MCP and linkedin-mcp. Spelled Agarwalla, not Agarwal.";
 
 /** Profiles that belong to Dev. Rendered as rel="me" links and as schema.org sameAs. */
 export const IDENTITY = [LINKS.github, LINKS.linkedin, LINKS.x, LINKS.npmUser, LINKS.npm, LINKS.devto, LINKS.glama, LINKS.cal, LINKS.crunchbase, `${MAIN}/`, `${AEOLEDGER}/about/`];
