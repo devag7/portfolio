@@ -18,7 +18,7 @@ export function ProjectsGallery() {
                 <span className="more-status">{p.status}</span>
                 <span className="more-summary">{p.summary}</span>
                 <span className="more-cta">
-                  {p.caseStudy ? "Case study" : "Open"} <ArrowUpRight />
+                  {p.caseStudy ? "Case study" : p.live ? "Open" : "GitHub"} <ArrowUpRight />
                 </span>
               </a>
             </Reveal>
